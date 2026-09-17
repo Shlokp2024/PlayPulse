@@ -61,7 +61,7 @@
 ## 🔧 Installation & Usage
 1️⃣ Clone the repo:
 ```bash
- git clone https://github.com/SRP4214/PlayPulse_Player_Tracking.git
+ git clone https://github.com/Shlokp2024/PlayPulse_Player_Tracking.git
  cd PlayPulse_Player_Tracking
 ```
 
